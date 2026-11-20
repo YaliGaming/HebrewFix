@@ -51,9 +51,9 @@ Open **Mod Menu** -> **Hebrew Fix** -> toggle **Enable/Disable**. Configuration 
 
 ## Project Structure
 
-- `shared/` - Common code shared between versions (text processing, configuration, mod initialization).
-- `fabric-1.21.11/` - Subproject for Minecraft 1.21.11 (Yarn mappings, Java 21).
-- `fabric-26.x/` - Unified subproject for Minecraft 26.1, 26.2, and 26.3+ (Mojang mappings, Java 25).
+- `shared/`: code shared between versions (text processing, configuration, mod initialization).
+- `fabric-1.21.11/`: subproject for Minecraft 1.21.11 (Yarn mappings, Java 21).
+- `fabric-26.x/`: one subproject for Minecraft 26.1, 26.2, and 26.3+ (Mojang mappings, Java 25).
 
 ## Building
 
@@ -95,4 +95,4 @@ cd fabric-26.x; ..\gradlew runClient -Pmc=26.1
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Released under the MIT License. See [LICENSE](LICENSE).
