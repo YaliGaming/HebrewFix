@@ -32,7 +32,7 @@ The underlying text in the chat input is never modified, only the visual preview
 | Version | Minecraft | Fabric Loader | Java | Fabric API |
 |---|---|---|---|---|
 | **1.21.11** | 1.21.11 | 0.19.3+ | 21+ | Required |
-| **26.x** | 26.1, 26.2, 26.3+ | 0.19.3+ | 25+ | Required |
+| **26.x** | 26.1, 26.2, 26.3, 26.4+ | 0.19.3+ | 25+ | Required |
 
 ## Download
 
@@ -53,7 +53,7 @@ Open **Mod Menu** -> **Hebrew Fix** -> toggle **Enable/Disable**. Configuration 
 
 - `shared/`: code shared between versions (text processing, configuration, mod initialization).
 - `fabric-1.21.11/`: subproject for Minecraft 1.21.11 (Yarn mappings, Java 21).
-- `fabric-26.x/`: one subproject for Minecraft 26.1, 26.2, and 26.3+ (Mojang mappings, Java 25).
+- `fabric-26.x/`: one subproject for Minecraft 26.1, 26.2, 26.3, and 26.4+ (Mojang mappings, Java 25).
 
 ## Building
 
@@ -80,7 +80,7 @@ Run Minecraft 1.21.11:
 cd fabric-1.21.11; ..\gradlew runClient
 ```
 
-Run Minecraft 26.x (defaults to 26.3):
+Run Minecraft 26.x (defaults to 26.4):
 
 ```powershell
 cd fabric-26.x; ..\gradlew runClient
@@ -89,8 +89,9 @@ cd fabric-26.x; ..\gradlew runClient
 Run specific 26.x versions:
 
 ```powershell
-cd fabric-26.x; ..\gradlew runClient -Pmc=26.2
-cd fabric-26.x; ..\gradlew runClient -Pmc=26.1
+cd fabric-26.x; ..\gradlew runClient "-Pmc=26.3"
+cd fabric-26.x; ..\gradlew runClient "-Pmc=26.2"
+cd fabric-26.x; ..\gradlew runClient "-Pmc=26.1"
 ```
 
 ## License

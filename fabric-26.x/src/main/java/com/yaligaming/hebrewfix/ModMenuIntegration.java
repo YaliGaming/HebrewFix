@@ -2,9 +2,9 @@ package com.yaligaming.hebrewfix;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
-import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.components.StringWidget;
+import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 
 public class ModMenuIntegration implements ModMenuApi {
@@ -29,6 +29,17 @@ public class ModMenuIntegration implements ModMenuApi {
 
         @Override
         protected void init() {
+            int titleWidth = this.font.width(this.title);
+            StringWidget titleWidget = new StringWidget(
+                this.width / 2 - titleWidth / 2,
+                30,
+                titleWidth,
+                this.font.lineHeight,
+                this.title,
+                this.font);
+            titleWidget.active = false;
+            addRenderableWidget(titleWidget);
+
             boolean enabled = HebrewFixConfig.isEnabled();
 
             addRenderableWidget(Button.builder(
@@ -58,13 +69,6 @@ public class ModMenuIntegration implements ModMenuApi {
                 .bounds(this.width / 2 - 75,
                     this.height / 2 + 10, 150, 20)
                 .build());
-        }
-
-        @Override
-        public void extractRenderState(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
-            super.extractRenderState(context, mouseX, mouseY, delta);
-            context.centeredText(this.font, this.title,
-                this.width / 2, 30, 0xFFFFFF);
         }
     }
 }

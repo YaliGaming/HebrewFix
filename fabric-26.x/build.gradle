@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17.17'
+    id 'net.fabricmc.fabric-loom' version '1.19.7'
     id 'maven-publish'
     id 'com.modrinth.minotaur' version '2.+'
 }
@@ -47,6 +47,12 @@ def versionMatrix = [
         fabric: "0.160.5+26.3",
         loader: "0.19.5",
         modmenu: "21.0.0-beta.1"
+    ],
+    "26.4": [
+        minecraft: "26.4",
+        fabric: "0.169.2+26.4",
+        loader: "0.20.1",
+        modmenu: "22.0.0-beta.2"
     ]
 ]
 
@@ -104,11 +110,11 @@ modrinth {
     token = System.getenv("MODRINTH_TOKEN")
     projectId = "hebrewfix"
     versionNumber = project.mod_version
-    versionName = "v${project.mod_version} for 26.1 - 26.3+"
-    changelog = "Added support for Minecraft 26.3"
+    versionName = "v${project.mod_version} for 26.1 - 26.4+"
+    changelog = "Added support for Minecraft 26.4"
     versionType = "release"
     uploadFile = jar
-    gameVersions = ["26.1", "26.2", "26.3"]
+    gameVersions = ["26.1", "26.2", "26.3", "26.4"]
     loaders = ["fabric"]
     dependencies {
         required.project "fabric-api"

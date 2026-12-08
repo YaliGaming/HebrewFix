@@ -33,7 +33,7 @@ Open **Mod Menu** -> **Hebrew Fix** -> toggle **Enable/Disable**. Configuration 
 
 | | 1.21.11 | 26.x |
 |---|---|---|
-| Minecraft | 1.21.11 | 26.1 - 26.3+ |
+| Minecraft | 1.21.11 | 26.1 - 26.4+ |
 | Fabric Loader | 0.19.3+ | 0.19.3+ |
 | Fabric API | Yes | Yes |
 | Java | 21+ | 25+ |
